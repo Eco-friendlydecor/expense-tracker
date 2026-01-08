@@ -1,72 +1,85 @@
-# 🎹 Digital Piano – HTML, CSS & JavaScript
+# 💰 Expense Tracker | HTML, CSS & JavaScript
 
-A simple and interactive **Digital Piano** built using **HTML, CSS, and Vanilla JavaScript**.  
-This project uses the **Web Audio API** to generate sounds directly in the browser—no external audio files required.
+A simple, clean, and fully functional **Expense Tracker Web Application** built using **HTML, CSS, and Vanilla JavaScript**.  
+This application allows users to add income and expenses, automatically calculates totals, and stores data permanently using **LocalStorage**.
 
-This project is part of the **20 Days 20 Projects Challenge – Day #05**.
+This project is part of the **20 Days 20 Projects Challenge – Day #07**.
 
 ---
 
-## 🚀 Live Demo
-👉 https://eco-friendlydecor.github.io/digital-piano/
+## 🌍 Live Demo
+https://eco-friendlydecor.github.io/expense-tracker/
 
 ---
 
 ## 📌 Features
-- 🎶 Play piano notes by **clicking keys** or using the **keyboard**
-- ⌨️ Keyboard mapping (A, W, S, E, D, F, T, G, Y, H, U, J, K)
-- 🔊 Sound generated using **Web Audio API**
-- 🎛️ Change waveform (sine, triangle, sawtooth, square)
-- 🔉 Master volume control
-- ⬆️⬇️ Octave up / down buttons
-- ✨ Visual key highlight while playing
-- 📱 Fully responsive (works on desktop & mobile)
+• Add income (positive values) and expenses (negative values)  
+• Persistent data storage using LocalStorage  
+• Automatic calculation of:
+  - Total Balance  
+  - Total Income  
+  - Total Expense  
+• Transaction history with delete option  
+• Color-coded transactions:
+  - Green for income  
+  - Red for expense  
+• Clean, modern, and responsive UI  
+• Real-time updates after every change  
 
 ---
 
 ## 🛠️ Technologies Used
-- **HTML5**
-- **CSS3**
-- **JavaScript (Vanilla)**
-- **Web Audio API**
+• HTML5  
+• CSS3  
+• JavaScript (Vanilla)  
+• Browser LocalStorage  
 
 ---
 
-## 🧠 Concepts Learned
-- AudioContext, OscillatorNode, GainNode
-- Keyboard & mouse event handling
-- DOM manipulation
-- ADSR envelope basics
-- Responsive UI design
+## 🧠 Concepts Covered
+• DOM manipulation  
+• JavaScript array methods (map, filter, reduce)  
+• LocalStorage (save and load persistent data)  
+• Event handling  
+• Form input validation  
+• Dynamic UI rendering  
 
 ---
 
 ## 📂 Project Structure
-digital-piano/
-│── index.html
-│── styles.css
-│── script.js
+expense-tracker/  
+index.html  
+styles.css  
+script.js  
+README.md  
 
 ---
 
 ## ▶️ How to Run Locally
 1. Clone the repository:
-   ```bash
-   git clone https://github.com/Eco-friendlydecor/digital-piano.git
-Open the folder in VS Code
+   git clone https://github.com/Eco-friendlydecor/expense-tracker.git
+2. Open the folder in Visual Studio Code
+3. Open `index.html` in browser or use Live Server
 
-Open index.html in browser
-(or use Live Server extension)
+---
 
-🙌 Author
+## 🎯 Learning Outcome
+This project helped me understand how to manage application state in JavaScript, store and retrieve persistent data using LocalStorage, dynamically update the UI, and efficiently calculate values using array methods.
 
-Chetan Sahu
-Aspiring Full Stack Developer
+---
 
-GitHub: https://github.com/Eco-friendlydecor
+## 👨‍💻 Author
+Chetan Sahu  
+Aspiring Full Stack Developer | Software Developer  
+India  
 
-LinkedIn: https://www.linkedin.com/in/chetan-sahu-247644296/
+📧 Email: chetansahu8837@gmail.com  
+🔗 GitHub: https://github.com/Eco-friendlydecor  
+🔗 LinkedIn: https://www.linkedin.com/in/chetan-sahu-247644296/
 
-📜 License
+---
 
+## 📜 License
 This project is open-source and free to use for learning and practice.
+
+⭐ If you like this project, don’t forget to star the repository!
